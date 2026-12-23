@@ -20,7 +20,7 @@ data/            7 张整理后的公开财报数据表（CSV）
 sql/analysis.sql 结构占比、同比（LAG）、收入贡献度、营业利润变化桥等查询
 build_db.py      CSV 导入 SQLite，运行查询，计算 A/B 实验样本量
 charts.py        生成 charts/ 下的 5 张图
-portfolio.html   作品集源文件（用浏览器打印为 PDF）
+portfolio.html   作品集源文件（用浏览器打印为 PDF）；index.html 为 GitHub Pages 网页版
 portfolio.pdf    作品集
 ```
 
